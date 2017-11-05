@@ -24,6 +24,9 @@ class SeasonalWeatherMod : Mod
 Example from: [SeasonalWeather's ModSettings](https://github.com/AaronCRobinson/SeasonalWeather/blob/master/Source/SeasonalWeather/ModSettings.cs)
 
 ## Listing_Standard.AddLabeledRadioList
+- Label line
+- Array or dictionary of labels
+- Value being set
 
 ```cs
 class MapRendererMod : Mod
