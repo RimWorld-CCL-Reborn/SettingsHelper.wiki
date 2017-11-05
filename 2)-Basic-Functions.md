@@ -1,5 +1,6 @@
-The bulk of settings helper is simply a wrapper for RimWorld's `Listing_Standard`. Here we will describe those wrapper methods and give example of how to use them.
+The bulk of settings helper is simply a wrapper for RimWorld's `Listing_Standard`. Here we will describe those wrapper methods and give example of how to use them. 
 
+- First make sure you are using the appropriate namespace `SettingsHelper`
 
 ## Listing_Standard.AddLabeledCheckbox
 - Label
