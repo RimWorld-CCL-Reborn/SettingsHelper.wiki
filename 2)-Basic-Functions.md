@@ -23,6 +23,33 @@ class SeasonalWeatherMod : Mod
 ```
 Example from: [SeasonalWeather's ModSettings](https://github.com/AaronCRobinson/SeasonalWeather/blob/master/Source/SeasonalWeather/ModSettings.cs)
 
+## Listing_Standard.AddLabeledRadioList
+
+```cs
+class MapRendererMod : Mod
+{
+    public static MapRendererSettings settings;
+
+    public static string[] exportFormats = { "JPG", "PNG" };
+
+    ...
+
+    public override void DoSettingsWindowContents(Rect inRect)
+    {
+        Listing_Standard listing_Standard = new Listing_Standard();
+        listing_Standard.Begin(inRect);
+        listing_Standard.AddLabeledCheckbox("MR_ShowWeatherLabel".Translate(), ref settings.showWeather);
+        listing_Standard.AddHorizontalLine(3f);
+        listing_Standard.AddLabeledRadioList($"{"MR_AddExportFormatOptionsDescription".Translate()}:", exportFormats, ref settings.exportFormat);
+        listing_Standard.AddHorizontalLine(3f);
+        listing_Standard.AddLabeledNumericalTextField<int>("MR_QualityLabel".Translate(), ref settings.quality, minValue: 1f, maxValue: 2000f);
+        listing_Standard.AddLabeledTextField("MR_PathLabel".Translate(), ref settings.path);
+        listing_Standard.End();
+        settings.Write();
+    }
+
+}
+```
 
 For the full details on this please refer to: [SettingsHelper.cs](https://github.com/AaronCRobinson/SettingsHelper/blob/master/Source/SettingsHelper/SettingsHelper.cs)
 
