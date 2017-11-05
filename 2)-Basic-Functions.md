@@ -50,6 +50,9 @@ class MapRendererMod : Mod
 
 }
 ```
+Example from: [MapRenderer's ModSettings](https://github.com/AaronCRobinson/MapRenderer/blob/master/Source/MapRenderer/ModSettings.cs)
+
+## Further reading
 
 For the full details on this please refer to: [SettingsHelper.cs](https://github.com/AaronCRobinson/SettingsHelper/blob/master/Source/SettingsHelper/SettingsHelper.cs)
 
