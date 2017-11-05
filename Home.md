@@ -9,4 +9,4 @@ Welcome to the SettingsHelper wiki! This helper is used to simplify working with
 - Color picker utility for providing UI for picking a color (credits to KaimeV)
 
 ## Where To Start?
-If familiar with Listing_Standard -> [here](https://github.com/AaronCRobinson/SettingsHelper/wiki/Basic-Functions)
+If familiar with Listing_Standard -> [Basic Functions](https://github.com/AaronCRobinson/SettingsHelper/wiki/Basic-Functions)
