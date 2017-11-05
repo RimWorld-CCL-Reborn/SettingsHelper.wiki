@@ -8,6 +8,10 @@ Welcome to the SettingsHelper wiki! This helper is used to simplify working with
 - Utilities for splitting rectangles
 - Color picker utility for providing UI for picking a color (credits to KaimeV)
 
+## Namespaces
+- SettingsHelper
+- ColorPicker.Dialog
+
 ## Where To Start?
 New to ModSettings -> [Quick intro to ModSettings](https://github.com/AaronCRobinson/SettingsHelper/wiki/1\)-Quick-intro-to-ModSettings)
 
