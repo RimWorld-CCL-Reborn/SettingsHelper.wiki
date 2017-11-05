@@ -9,8 +9,8 @@ Welcome to the SettingsHelper wiki! This helper is used to simplify working with
 - Color picker utility for providing UI for picking a color (credits to KaimeV)
 
 ## Where To Start?
-New to ModSettings -> [Quick intro to ModSettings](https://github.com/AaronCRobinson/SettingsHelper/wiki/1)-Quick-intro-to-ModSettings)
+New to ModSettings -> [Quick intro to ModSettings](https://github.com/AaronCRobinson/SettingsHelper/wiki/1\)-Quick-intro-to-ModSettings)
 
-If familiar with Listing_Standard -> [Basic Functions](https://github.com/AaronCRobinson/SettingsHelper/wiki/2)-Basic-Functions)
+If familiar with Listing_Standard -> [Basic Functions](https://github.com/AaronCRobinson/SettingsHelper/wiki/2\)-Basic-Functions)
 
-Color's GUI -> [Color Picker](https://github.com/AaronCRobinson/SettingsHelper/wiki/3)-Color-Picker)
+Color's GUI -> [Color Picker](https://github.com/AaronCRobinson/SettingsHelper/wiki/3\)-Color-Picker)
