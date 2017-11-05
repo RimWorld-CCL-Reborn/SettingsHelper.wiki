@@ -1,5 +1,7 @@
 SettingsHelper includes a Color Picker utility original implemented by KiameV for [rimworld-recolorzones](https://github.com/KiameV/rimworld-recolorzones). Here is an example that utilizes it.
 
+- First make sure we are using the appropriate namespace, `ColorPicker.Dialog`
+
 ```cs
 listing_Standard.AddColorPickerButton("BMM_HuntingIndicatorSizeLabel".Translate(), settings.overlayColors.wildlifeHostiles, (SelectionColorWidget scw) => {
     settings.overlayColors.wildlifeHostiles = scw.SelectedColor;
