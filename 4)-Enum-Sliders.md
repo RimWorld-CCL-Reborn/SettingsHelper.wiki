@@ -11,7 +11,8 @@ public override void DoSettingsWindowContents(Rect inRect)
 {
    Listing_Standard listing = new Listing_Standard();
    listing.Begin(inRect);
-   listing.AddLabeledSlider<FirewatcherChieftainness>("FireWatcher Chieftainness", ref settings.chieftainness);
+   listing.AddLabeledSlider<FirewatcherChieftainness>("FireWatcher Chieftainness", 
+                                                      ref settings.chieftainness);
    listing.End();
    settings.Write();
 }
