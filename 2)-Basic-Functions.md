@@ -15,8 +15,10 @@ class SeasonalWeatherMod : Mod
     {
         Listing_Standard listing_Standard = new Listing_Standard();
         listing_Standard.Begin(inRect);
-        listing_Standard.AddLabeledCheckbox("EnableEarthquakesLabel".Translate() + ": ", ref settings.enableEarthquakes);
-        listing_Standard.AddLabeledCheckbox("EnableWildfiresLabel".Translate() + ": ", ref settings.enableWildfires);
+        listing_Standard.AddLabeledCheckbox("EnableEarthquakesLabel".Translate() + ": ", 
+                ref settings.enableEarthquakes);
+        listing_Standard.AddLabeledCheckbox("EnableWildfiresLabel".Translate() + ": ", 
+                ref settings.enableWildfires);
         listing_Standard.End();
         settings.Write();
     }
