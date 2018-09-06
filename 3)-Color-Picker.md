@@ -11,3 +11,13 @@ listing_Standard.AddColorPickerButton("BMM_HuntingIndicatorSizeLabel".Translate(
 Example from: [BetterMiniMap's ModSettings](https://github.com/AaronCRobinson/BetterMiniMap/blob/master/Source/BetterMiniMap/ModSettings.cs)
 
 `SelectionColorWidget` tracks the selection in the widget's UI and then allows an action to be called used as a callback (to store the selection setting change). 
+
+## Translation
+
+Currently translations for the content in the SettingsHelper require each mod to have the language data.
+
+Example data:
+
+```xml
+<SH_ColorPresetHelp>To use a preset, click on it. To change a preset, hold shift to select the present to change.</SH_ColorPresetHelp>
+```
